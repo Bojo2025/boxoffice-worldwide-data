@@ -1,81 +1,258 @@
 {
  "day": "2026-12-29",
  "used": 75,
- "checked": [
-  "2 aile arasinda",
-  "a deadly affair the pamela smart story",
-  "air bud returns",
-  "another disaster holiday",
-  "avatar",
-  "avatar the way of water",
-  "avengers endgame",
-  "avengers infinity war",
-  "baahubali 2 the conclusion",
-  "backrooms",
-  "behemoth",
-  "bunker",
-  "chor nikal ke bhaga 2",
-  "cloud girl",
-  "club kid",
-  "dangal",
-  "disneys hexed",
-  "dr seuss the grinch",
-  "drag",
-  "ebenezer",
-  "elsinore",
-  "fing",
-  "focker in law",
-  "from season 1",
-  "george michael the faith tour",
-  "ghost soldier",
-  "give me some sugah",
-  "grifters season 1",
-  "hide and see limited series",
-  "hoppers",
-  "i play rocky",
-  "jumanji open world",
-  "lords of war",
-  "maserati the brothers",
-  "michael",
-  "minions monsters",
-  "mr irrelevant",
-  "ne zha 2",
-  "nella gioia e nel dolore",
-  "o m operation mole",
-  "obsession",
-  "once upon a time in the middle east",
-  "pegasus 3",
-  "pendulum",
-  "permafrost",
-  "prahaar the nikam story",
-  "project hail mary",
-  "pushpa 2 the rule",
-  "ramayana",
-  "ray gunn",
-  "resident evil",
-  "resident evil 2026",
-  "river",
-  "spider man no way home",
-  "star wars episode vii the force awakens",
-  "tantara limited series",
-  "tender loving care",
-  "the angry birds movie 3",
-  "the cat in the hat",
-  "the debut",
-  "the devil wears prada 2",
-  "the hunger games sunrise on the reaping",
-  "the murder of jonbenét ramsey limited series",
-  "the odyssey 2026",
-  "the super mario galaxy movie",
-  "the third parent",
-  "titanic",
-  "trinity season 1",
-  "violent night 2",
-  "werwulf",
-  "wild horse nine",
-  "yolki 13 ёлки 13",
-  "you can see everything",
-  "zero a d the birth of christ",
-  "zootopia 2"
- ]
+ "misses": {
+  "dr seuss the grinch": {
+   "title": "Dr. Seuss' The Grinch",
+   "year": null,
+   "last": "2026-12-29",
+   "retries": 0,
+   "requeue": true
+  },
+  "chor nikal ke bhaga 2": {
+   "title": "Chor Nikal Ke Bhaga 2",
+   "year": null,
+   "last": "2026-12-29",
+   "retries": 0,
+   "requeue": true
+  },
+  "the murder of jonbenét ramsey limited series": {
+   "title": "The Murder of JonBenét Ramsey: Limited Series",
+   "year": null,
+   "last": "2026-12-29",
+   "retries": 0,
+   "requeue": true
+  },
+  "trinity season 1": {
+   "title": "Trinity: Season 1",
+   "year": null,
+   "last": "2026-12-29",
+   "retries": 0,
+   "requeue": true
+  },
+  "from season 1": {
+   "title": "From: Season 1",
+   "year": null,
+   "last": "2026-12-29",
+   "retries": 0,
+   "requeue": true
+  },
+  "grifters season 1": {
+   "title": "Grifters: Season 1",
+   "year": null,
+   "last": "2026-12-29",
+   "retries": 0,
+   "requeue": true
+  },
+  "tantara limited series": {
+   "title": "Tantara: Limited Series",
+   "year": null,
+   "last": "2026-12-29",
+   "retries": 0,
+   "requeue": true
+  },
+  "hide and see limited series": {
+   "title": "Hide and See!: Limited Series",
+   "year": null,
+   "last": "2026-12-29",
+   "retries": 0,
+   "requeue": true
+  },
+  "zero a d the birth of christ": {
+   "title": "Zero A.D.: The Birth of Christ",
+   "year": 2026,
+   "last": "2026-12-29",
+   "retries": 0,
+   "requeue": true
+  },
+  "violent night 2": {
+   "title": "Violent Night 2",
+   "year": 2026,
+   "last": "2026-12-29",
+   "retries": 0,
+   "requeue": true
+  },
+  "tender loving care": {
+   "title": "Tender Loving Care",
+   "year": null,
+   "last": "2026-12-29",
+   "retries": 0,
+   "requeue": true
+  },
+  "george michael the faith tour": {
+   "title": "George Michael: The Faith Tour",
+   "year": null,
+   "last": "2026-12-29",
+   "retries": 0,
+   "requeue": true
+  },
+  "pegasus 3": {
+   "title": "Pegasus 3",
+   "year": 2026,
+   "last": "2026-12-29",
+   "retries": 0,
+   "requeue": true
+  },
+  "hoppers": {
+   "title": "Hoppers",
+   "year": 2026,
+   "last": "2026-12-29",
+   "retries": 0,
+   "requeue": true
+  },
+  "once upon a time in the middle east": {
+   "title": "Once Upon a Time in the Middle East",
+   "year": 2026,
+   "last": "2026-12-29",
+   "retries": 0,
+   "requeue": true
+  },
+  "pendulum": {
+   "title": "Pendulum",
+   "year": 2027,
+   "last": "2026-12-29",
+   "retries": 0,
+   "requeue": true
+  },
+  "cloud girl": {
+   "title": "Cloud Girl",
+   "year": 2027,
+   "last": "2026-12-29",
+   "retries": 0,
+   "requeue": true
+  },
+  "bunker": {
+   "title": "Bunker",
+   "year": 2027,
+   "last": "2026-12-29",
+   "retries": 0,
+   "requeue": true
+  },
+  "fing": {
+   "title": "Fing!",
+   "year": 2027,
+   "last": "2026-12-29",
+   "retries": 0,
+   "requeue": true
+  },
+  "air bud returns": {
+   "title": "Air Bud Returns",
+   "year": 2027,
+   "last": "2026-12-29",
+   "retries": 0,
+   "requeue": true
+  },
+  "lords of war": {
+   "title": "Lords of War",
+   "year": 2027,
+   "last": "2026-12-29",
+   "retries": 0,
+   "requeue": true
+  },
+  "the third parent": {
+   "title": "The Third Parent",
+   "year": 2027,
+   "last": "2026-12-29",
+   "retries": 0,
+   "requeue": true
+  },
+  "another disaster holiday": {
+   "title": "Another Disaster Holiday",
+   "year": null,
+   "last": "2026-12-29",
+   "retries": 0,
+   "requeue": true
+  },
+  "o m operation mole": {
+   "title": "O.M Operation Mole",
+   "year": null,
+   "last": "2026-12-29",
+   "retries": 0,
+   "requeue": true
+  },
+  "prahaar the nikam story": {
+   "title": "Prahaar - The Nikam Story",
+   "year": null,
+   "last": "2026-12-29",
+   "retries": 0,
+   "requeue": true
+  },
+  "titanic": {
+   "title": "Titanic",
+   "year": 1997,
+   "last": "2026-12-29",
+   "retries": 0,
+   "requeue": true
+  },
+  "star wars episode vii the force awakens": {
+   "title": "Star Wars: Episode VII - The Force Awakens",
+   "year": 2015,
+   "last": "2026-12-29",
+   "retries": 0,
+   "requeue": true
+  },
+  "avengers infinity war": {
+   "title": "Avengers: Infinity War",
+   "year": 2018,
+   "last": "2026-12-29",
+   "retries": 0,
+   "requeue": true
+  },
+  "zootopia 2": {
+   "title": "Zootopia 2",
+   "year": 2025,
+   "last": "2026-12-29",
+   "retries": 0,
+   "requeue": true
+  },
+  "the odyssey 2026": {
+   "title": "The Odyssey (2026)",
+   "year": null,
+   "last": "2026-12-29",
+   "retries": 0,
+   "requeue": true
+  },
+  "resident evil 2026": {
+   "title": "Resident Evil (2026)",
+   "year": null,
+   "last": "2026-12-29",
+   "retries": 0,
+   "requeue": true
+  },
+  "yolki 13 ёлки 13": {
+   "title": "Yolki 13 (Ёлки 13)",
+   "year": null,
+   "last": "2026-12-29",
+   "retries": 0,
+   "requeue": true
+  },
+  "nella gioia e nel dolore": {
+   "title": "Nella gioia e nel dolore",
+   "year": null,
+   "last": "2026-12-29",
+   "retries": 0,
+   "requeue": true
+  },
+  "2 aile arasinda": {
+   "title": "2 Aile Arasinda",
+   "year": 2026,
+   "last": "2026-12-29",
+   "retries": 0,
+   "requeue": true
+  },
+  "drag": {
+   "title": "Drag",
+   "year": 2027,
+   "last": "2026-12-29",
+   "retries": 0,
+   "requeue": true
+  },
+  "maserati the brothers": {
+   "title": "Maserati: The Brothers",
+   "year": 2027,
+   "last": "2026-12-29",
+   "retries": 0,
+   "requeue": true
+  }
+ }
 }
