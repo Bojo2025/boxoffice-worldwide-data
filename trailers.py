@@ -1,6 +1,9 @@
 """Daily official trailer lookup. Manual rows in overrides.json:
 [title,year,videoId,officialHandle]; null videoId suppresses that title.
 Reserve 15 daily searches for due retries, up to three per miss. Dates use Pacific time.
+Queue priority: current Netflix India chart, Indian titles abroad, then the
+worldwide Netflix chart, the manual target queue and older weeks. The
+Numbers and Apple theatrical sources are no longer read.
 """
 import html
 import json
@@ -19,7 +22,10 @@ Illumination SearchlightPictures FocusFeatures A24 HBO PrimeVideoIN
 yrf DharmaMovies RedChilliesEntertainment tseries SonyPicturesIndia
 AngelStudiosInc AvatarOfficial UTVMotionPictures netflixkcontent NetflixJP netflixph
 NetflixBrasil NetflixFrance stillwatchingnetflix FXNetworks dcofficial paramountplus
-neonrated DisneyUK HombaleFilms MaddockFilms suntv VyjayanthiNetwork MythriMovieMakers""".split()
+neonrated DisneyUK HombaleFilms MaddockFilms suntv VyjayanthiNetwork MythriMovieMakers
+SonyMusicIndia ZeeStudios TipsOfficial SunPictures JungleePictures LycaProductions
+JioHotstar SaregamaMusic ThinkMusicOfficial MangoMusic ExcelEntertainment
+GoldminesTelefilms AGSEntertainment PanoramaStudios TSeriesTamil ManoramaMAX""".split()
 LIMIT = 75
 RETRY_LIMIT = 15
 OUT = Path("trailers.json")
@@ -41,62 +47,46 @@ def read(path):
     return json.loads(Path(path).read_text())
 
 
-def live_targets(active):
-    """Use the same public charts as the app. If unavailable, retain the saved queue."""
-    sources = {
-        "schedule": "https://www.the-numbers.com/movies/release-schedule",
-        "day": "https://www.the-numbers.com/daily-box-office-chart",
-        "weekend": "https://www.the-numbers.com/international-charts-overview",
-        "apple": "https://itunes.apple.com/us/rss/topmovies/limit=50/json",
-    }
-    today = datetime.now(ZoneInfo("America/New_York")).date().isoformat()
-    horizon = (datetime.fromisoformat(today) + timedelta(days=90)).date().isoformat()
-    for source, url in sources.items():
-        try:
-            req = urllib.request.Request(url, headers={"User-Agent": "BoxOfficeWorldwide/0.10"})
-            with urllib.request.urlopen(req, timeout=12) as response:
-                text = response.read().decode("utf-8")
-            if source == "apple":
-                for movie in json.loads(text)["feed"]["entry"]:
-                    yield movie["im:name"]["label"], None
-                continue
-            date = ""
-            for row in re.findall(r"<tr\b.*?</tr>", text, re.I | re.S):
-                if source == "schedule":
-                    stamp = re.search(r'id="(\d{4}-\d\d-\d\d)"', row)
-                    if stamp:
-                        date = stamp[1]
-                    if not today <= date <= horizon or "(wide)" not in row.lower():
-                        continue
-                elif "$" not in row:
-                    continue
-                film = re.search(r'<a\b[^>]*href="/movie/([^"]+)"[^>]*>(.*?)</a>', row, re.I | re.S)
-                if not film:
-                    continue
-                title = html.unescape(re.sub("<[^>]*>", "", film[2])).strip()
-                year = re.search(r"\(((?:19|20)\d{2})", film[1])
-                if title and "…" not in title:
-                    active.add(key(title))
-                    yield title, int(year[1]) if year else None
-        except (OSError, ValueError, KeyError, TypeError) as exc:
-            print("Skipping unavailable chart", source, type(exc).__name__)
-
 
 def targets(active):
-    # Prioritise the current Netflix charts, followed by the cross-tab queue.
+    # Priority: current Netflix India chart, Indian titles abroad, the
+    # worldwide Netflix chart, then the manual queue and older weeks.
     weeks = sorted(Path("weeks").glob("20*.json"), reverse=True)
-    if weeks:
-        latest = read(weeks[0])
-        for chart in latest["charts"].values():
-            active.update(key(r[0]) for r in chart["points"])
-        for rows in latest["world"].values():
-            active.update(key(r[0]) for r in rows)
-            for row in rows[:3]:
-                yield row[0], None
-    yield from live_targets(active)
+    if not weeks:
+        yield from read("trailer-targets.json")
+        return
+    latest = read(weeks[0])
+    for chart in latest["charts"].values():
+        active.update(key(r[0]) for r in chart["points"])
+    for rows in latest["world"].values():
+        active.update(key(r[0]) for r in rows)
+    india_now = []
+    for kind in ("Films", "TV"):
+        chart = latest["charts"][kind]
+        india_now.append([chart["points"][i][0] for i in chart["ranks"]["IN"]])
+    for film, show in zip(*india_now):
+        yield film, None
+        yield show, None
+    # Indian titles abroad: charted in India's Top 10 in some week of the
+    # feed, ordered by this week's country count, then #1 spots.
+    payloads = [latest] + [read(path) for path in weeks[1:]]
+    indian = set()
+    for week in payloads:
+        for chart in week["charts"].values():
+            indian.update(key(chart["points"][i][0]) for i in chart["ranks"]["IN"])
+    abroad = []
+    for chart in latest["charts"].values():
+        for row in chart["points"]:
+            if key(row[0]) in indian:
+                abroad.append((-row[2], -row[3], row[0]))
+    for _, _, title in sorted(abroad):
+        yield title, None
+    for category in ("Films (Non-English)", "TV (Non-English)",
+                     "Films (English)", "TV (English)"):
+        for row in latest["world"].get(category, []):
+            yield row[0], None
     yield from read("trailer-targets.json")
-    for path in weeks:
-        week = read(path)
+    for week in payloads:
         for chart in week["charts"].values():
             for row in chart["points"]:
                 yield row[0], None
@@ -107,7 +97,8 @@ def targets(active):
 BRAND = (r"(?:marvel studios|marvel|disney(?:s| pixar)?|pixar|netflix|"
          r"warner bros(?: pictures)?|20th century studios|universal pictures|"
          r"sony pictures|paramount pictures|angel studios|prime video|"
-         r"dc studios|a24|jio studios|amazon mgm studios)(?: presents)?")
+         r"dc studios|a24|jio studios|amazon mgm studios|zee studios|sun pictures|"
+         r"excel entertainment)(?: presents)?")
 MARKER = re.compile(
     r"\b(?:(?:official|new|final|main|international|theatrical|teaser|"
     r"hd|hindi|english|telugu|tamil|kannada|malayalam) )*"
