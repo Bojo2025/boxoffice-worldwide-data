@@ -26,7 +26,7 @@ def api(resource, **params):
     url = "https://www.googleapis.com/youtube/v3/" + resource + "?" + urllib.parse.urlencode(params)
     req = urllib.request.Request(url, headers={"X-Goog-Api-Key": os.environ["YOUTUBE_API_KEY"]})
     with urllib.request.urlopen(req, timeout=20) as response:
-        return json.load(response)["items"]
+        return json.load(response).get("items", [])
 
 
 def key(title):
@@ -84,6 +84,8 @@ def main():
     if batch or pending:
         for handle in CHANNELS:
             rows = api("channels", part="id", forHandle="@"+handle)
+            if not rows:
+                print("Skipping unresolved channel", handle)
             if rows:
                 channels[rows[0]["id"]] = handle
         if not channels:
