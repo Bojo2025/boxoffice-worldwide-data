@@ -4,7 +4,7 @@ import datetime as dt
 import json
 import os
 import tempfile
-import urllib.request
+import subprocess
 from collections import defaultdict
 from pathlib import Path
 
@@ -22,7 +22,10 @@ def require(condition, message):
 def rows(kind, folder):
     path = folder / (kind + ".tsv")
     if not path.exists():
-        urllib.request.urlretrieve(BASE + kind + ".tsv", path)
+        subprocess.run(["curl", "--fail", "--silent", "--show-error", "--location",
+                        "--compressed", "--retry", "3", "--retry-all-errors",
+                        "--max-time", "140", "--output", str(path), BASE + kind + ".tsv"],
+                       check=True)
     with path.open(encoding="utf-8-sig", newline="") as f:
         yield from csv.DictReader(f, delimiter="\t", quoting=csv.QUOTE_NONE)
 
