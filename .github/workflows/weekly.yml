@@ -1,0 +1,24 @@
+name: Refresh Netflix charts
+on:
+  schedule:
+    - cron: '27 7 * * 3'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: weekly-charts
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch and validate before publishing
+        run: python3 update.py
+      - name: Publish all weeks together
+        run: |
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add -A -- weeks
+          git diff --cached --quiet && exit 0
+          git commit -m "Refresh rolling Netflix charts"
+          git push origin HEAD:main
