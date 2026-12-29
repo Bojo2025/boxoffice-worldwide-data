@@ -1,6 +1,6 @@
 """Daily official trailer lookup. Manual rows in overrides.json:
 [title,year,videoId,officialHandle]; null videoId suppresses that title.
-New titles first, then at most three retries per miss. Dates use Pacific time.
+Reserve 15 daily searches for due retries, up to three per miss. Dates use Pacific time.
 """
 import html
 import json
@@ -21,6 +21,7 @@ AngelStudiosInc AvatarOfficial UTVMotionPictures netflixkcontent NetflixJP netfl
 NetflixBrasil NetflixFrance stillwatchingnetflix FXNetworks dcofficial paramountplus
 neonrated DisneyUK HombaleFilms MaddockFilms suntv VyjayanthiNetwork MythriMovieMakers""".split()
 LIMIT = 75
+RETRY_LIMIT = 15
 OUT = Path("trailers.json")
 STATE = Path("trailer-checks.json")
 
@@ -225,10 +226,20 @@ def plan(state, excluded, today):
     return list(fresh.items()) + retries, misses
 
 
+def allocate(queue, misses, remaining, retries_used):
+    # Unneeded retry slots go to fresh titles. Respect earlier runs today.
+    fresh, due = [], []
+    for item in queue:
+        (due if item[0] in misses else fresh).append(item)
+    reserved = min(len(due), remaining, max(0, RETRY_LIMIT - retries_used))
+    return fresh[:remaining - reserved] + due[:reserved]
+
+
 def main():
     today = datetime.now(ZoneInfo("America/Los_Angeles")).date().isoformat()
     state = read(STATE) if STATE.exists() else {}
     used = state.get("used", 0) if state.get("day") == today else 0
+    retries_used = state.get("retries_used", 0) if state.get("day") == today else 0
     manual = read("overrides.json")
     blocked = {key(r[0]) for r in manual}
     previous = read(OUT)["items"]
@@ -240,7 +251,7 @@ def main():
         queue, misses = plan(state, excluded, date.fromisoformat(today))
     else:
         queue, misses = [], state.get("misses", {})
-    batch = queue[:remaining]
+    batch = allocate(queue, misses, remaining, retries_used)
     pending = [r for r in manual if r[2] and r not in previous]
     channels = {}
     if batch or pending:
@@ -275,6 +286,8 @@ def main():
         query = re.sub(r"(?i)[: ]+limited series$", "", title).strip()
         suffix = " official teaser" if old and old["retries"] == 1 else " trailer"
         attempts += 1
+        if old is not None:
+            retries_used += 1
         try:
             rows = api("search", part="snippet", q=query+suffix, type="video",
                        videoEmbeddable="true", maxResults=50)
@@ -295,10 +308,10 @@ def main():
                                 retries=old["retries"]+1 if old else 0)
     if not result:
         raise ValueError("empty feed")
-    print(f"Searches {attempts}, new matches {hits}, daily searches {used+attempts}/{LIMIT}, feed rows {len(result)}")
+    print(f"Searches {attempts}, new matches {hits}, daily searches {used+attempts}/{LIMIT}, retries {retries_used}/{RETRY_LIMIT}, feed rows {len(result)}")
     # The workflow publishes both files in one commit, only on success.
     for path, obj in [(OUT,dict(items=result, verified=today)),
-                      (STATE,dict(day=today,used=used+attempts,misses=misses))]:
+                      (STATE,dict(day=today,used=used+attempts,retries_used=retries_used,misses=misses))]:
         path.write_text(json.dumps(obj, ensure_ascii=False, indent=1)+"\n")
 
 
