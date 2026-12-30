@@ -1,112 +1,49 @@
 {
- "day": "2026-12-29",
+ "day": "2026-12-30",
  "used": 75,
- "retries_used": 0,
+ "retries_used": 15,
  "misses": {
   "dr seuss the grinch": {
    "title": "Dr. Seuss' The Grinch",
    "year": null,
-   "last": "2026-12-29",
-   "retries": 0,
-   "requeue": true
-  },
-  "chor nikal ke bhaga 2": {
-   "title": "Chor Nikal Ke Bhaga 2",
-   "year": null,
-   "last": "2026-12-29",
-   "retries": 0,
-   "requeue": true
-  },
-  "the murder of jonbenét ramsey limited series": {
-   "title": "The Murder of JonBenét Ramsey: Limited Series",
-   "year": null,
-   "last": "2026-12-29",
-   "retries": 0,
-   "requeue": true
-  },
-  "trinity season 1": {
-   "title": "Trinity: Season 1",
-   "year": null,
-   "last": "2026-12-29",
-   "retries": 0,
-   "requeue": true
+   "last": "2026-12-30",
+   "retries": 1
   },
   "from season 1": {
    "title": "From: Season 1",
    "year": null,
-   "last": "2026-12-29",
-   "retries": 0,
-   "requeue": true
+   "last": "2026-12-30",
+   "retries": 1
   },
   "grifters season 1": {
    "title": "Grifters: Season 1",
    "year": null,
-   "last": "2026-12-29",
-   "retries": 0,
-   "requeue": true
-  },
-  "tantara limited series": {
-   "title": "Tantara: Limited Series",
-   "year": null,
-   "last": "2026-12-29",
-   "retries": 0,
-   "requeue": true
-  },
-  "hide and see limited series": {
-   "title": "Hide and See!: Limited Series",
-   "year": null,
-   "last": "2026-12-29",
-   "retries": 0,
-   "requeue": true
-  },
-  "zero a d the birth of christ": {
-   "title": "Zero A.D.: The Birth of Christ",
-   "year": 2026,
-   "last": "2026-12-29",
-   "retries": 0,
-   "requeue": true
-  },
-  "violent night 2": {
-   "title": "Violent Night 2",
-   "year": 2026,
-   "last": "2026-12-29",
-   "retries": 0,
-   "requeue": true
+   "last": "2026-12-30",
+   "retries": 1
   },
   "tender loving care": {
    "title": "Tender Loving Care",
    "year": null,
-   "last": "2026-12-29",
-   "retries": 0,
-   "requeue": true
+   "last": "2026-12-30",
+   "retries": 1
   },
   "george michael the faith tour": {
    "title": "George Michael: The Faith Tour",
    "year": null,
-   "last": "2026-12-29",
-   "retries": 0,
-   "requeue": true
+   "last": "2026-12-30",
+   "retries": 1
   },
   "pegasus 3": {
    "title": "Pegasus 3",
    "year": 2026,
-   "last": "2026-12-29",
-   "retries": 0,
-   "requeue": true
-  },
-  "hoppers": {
-   "title": "Hoppers",
-   "year": 2026,
-   "last": "2026-12-29",
-   "retries": 0,
-   "requeue": true
+   "last": "2026-12-30",
+   "retries": 1
   },
   "once upon a time in the middle east": {
    "title": "Once Upon a Time in the Middle East",
    "year": 2026,
-   "last": "2026-12-29",
-   "retries": 0,
-   "requeue": true
+   "last": "2026-12-30",
+   "retries": 1
   },
   "pendulum": {
    "title": "Pendulum",
@@ -254,6 +191,162 @@
    "last": "2026-12-29",
    "retries": 0,
    "requeue": true
+  },
+  "chiranjeevis megaverse season 1": {
+   "title": "Chiranjeevi’s Megaverse: Season 1",
+   "year": null,
+   "last": "2026-12-30",
+   "retries": 0
+  },
+  "emily in paris season 6": {
+   "title": "Emily in Paris: Season 6",
+   "year": null,
+   "last": "2026-12-30",
+   "retries": 0
+  },
+  "o saathi re the shape of desire season 1": {
+   "title": "O Saathi Re: The Shape of Desire: Season 1",
+   "year": null,
+   "last": "2026-12-30",
+   "retries": 0
+  },
+  "the great indian kapil show season 5": {
+   "title": "The Great Indian Kapil Show: Season 5",
+   "year": null,
+   "last": "2026-12-30",
+   "retries": 0
+  },
+  "akka the protectors season 1": {
+   "title": "Akka: The Protectors: Season 1",
+   "year": null,
+   "last": "2026-12-30",
+   "retries": 0
+  },
+  "raw december 21 2026": {
+   "title": "Raw: December 21, 2026",
+   "year": null,
+   "last": "2026-12-30",
+   "retries": 0
+  },
+  "roadies rebirth season 21": {
+   "title": "Roadies Rebirth: Season 21",
+   "year": null,
+   "last": "2026-12-30",
+   "retries": 0
+  },
+  "wwe smackdown december 25 2026": {
+   "title": "WWE SmackDown: December 25, 2026",
+   "year": null,
+   "last": "2026-12-30",
+   "retries": 0
+  },
+  "guarding stars": {
+   "title": "Guarding Stars",
+   "year": null,
+   "last": "2026-12-30",
+   "retries": 0
+  },
+  "chaalchitra the sacred frame season 1": {
+   "title": "Chaalchitra: The Sacred Frame: Season 1",
+   "year": null,
+   "last": "2026-12-30",
+   "retries": 0
+  },
+  "dhindora season 2": {
+   "title": "Dhindora: Season 2",
+   "year": null,
+   "last": "2026-12-30",
+   "retries": 0
+  },
+  "lupin part 1": {
+   "title": "Lupin: Part 1",
+   "year": null,
+   "last": "2026-12-30",
+   "retries": 0
+  },
+  "march of the jaguars": {
+   "title": "March of the Jaguars",
+   "year": null,
+   "last": "2026-12-30",
+   "retries": 0
+  },
+  "million dollar secret mexico season 1": {
+   "title": "Million Dollar Secret: Mexico: Season 1",
+   "year": null,
+   "last": "2026-12-30",
+   "retries": 0
+  },
+  "alicias law season 1": {
+   "title": "Alicia's Law: Season 1",
+   "year": null,
+   "last": "2026-12-30",
+   "retries": 0
+  },
+  "between lands season 2": {
+   "title": "Between Lands: Season 2",
+   "year": null,
+   "last": "2026-12-30",
+   "retries": 0
+  },
+  "how the grinch stole christmas": {
+   "title": "How the Grinch Stole Christmas",
+   "year": null,
+   "last": "2026-12-30",
+   "retries": 0
+  },
+  "one last shot": {
+   "title": "One Last Shot",
+   "year": null,
+   "last": "2026-12-30",
+   "retries": 0
+  },
+  "danny go season 3": {
+   "title": "Danny Go!: Season 3",
+   "year": null,
+   "last": "2026-12-30",
+   "retries": 0
+  },
+  "witch on the holy night": {
+   "title": "Witch on the Holy Night",
+   "year": 2027,
+   "last": "2026-12-30",
+   "retries": 0
+  },
+  "karoshi": {
+   "title": "Karoshi",
+   "year": 2027,
+   "last": "2026-12-30",
+   "retries": 0
+  },
+  "wishful thinking": {
+   "title": "Wishful Thinking",
+   "year": 2027,
+   "last": "2026-12-30",
+   "retries": 0
+  },
+  "in a violent nature 2": {
+   "title": "In a Violent Nature 2",
+   "year": 2027,
+   "last": "2026-12-30",
+   "retries": 0
+  },
+  "thats her": {
+   "title": "That’s Her",
+   "year": 2027,
+   "last": "2026-12-30",
+   "retries": 0
+  },
+  "untitled angel studios film": {
+   "title": "Untitled Angel Studios Film",
+   "year": 2027,
+   "last": "2026-12-30",
+   "retries": 0
+  },
+  "wife dog": {
+   "title": "Wife & Dog",
+   "year": 2027,
+   "last": "2026-12-30",
+   "retries": 0
   }
  }
 }
