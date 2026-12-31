@@ -1,5 +1,5 @@
 {
- "day": "2026-12-30",
+ "day": "2026-12-31",
  "used": 75,
  "retries_used": 15,
  "misses": {
@@ -48,107 +48,68 @@
   "pendulum": {
    "title": "Pendulum",
    "year": 2027,
-   "last": "2026-12-29",
-   "retries": 0,
-   "requeue": true
+   "last": "2026-12-31",
+   "retries": 1
   },
   "cloud girl": {
    "title": "Cloud Girl",
    "year": 2027,
-   "last": "2026-12-29",
-   "retries": 0,
-   "requeue": true
+   "last": "2026-12-31",
+   "retries": 1
   },
   "bunker": {
    "title": "Bunker",
    "year": 2027,
-   "last": "2026-12-29",
-   "retries": 0,
-   "requeue": true
-  },
-  "fing": {
-   "title": "Fing!",
-   "year": 2027,
-   "last": "2026-12-29",
-   "retries": 0,
-   "requeue": true
+   "last": "2026-12-31",
+   "retries": 1
   },
   "air bud returns": {
    "title": "Air Bud Returns",
    "year": 2027,
-   "last": "2026-12-29",
-   "retries": 0,
-   "requeue": true
+   "last": "2026-12-31",
+   "retries": 1
   },
   "lords of war": {
    "title": "Lords of War",
    "year": 2027,
-   "last": "2026-12-29",
-   "retries": 0,
-   "requeue": true
+   "last": "2026-12-31",
+   "retries": 1
   },
   "the third parent": {
    "title": "The Third Parent",
    "year": 2027,
-   "last": "2026-12-29",
-   "retries": 0,
-   "requeue": true
+   "last": "2026-12-31",
+   "retries": 1
   },
   "another disaster holiday": {
    "title": "Another Disaster Holiday",
    "year": null,
-   "last": "2026-12-29",
-   "retries": 0,
-   "requeue": true
+   "last": "2026-12-31",
+   "retries": 1
   },
   "o m operation mole": {
    "title": "O.M Operation Mole",
    "year": null,
-   "last": "2026-12-29",
-   "retries": 0,
-   "requeue": true
+   "last": "2026-12-31",
+   "retries": 1
   },
   "prahaar the nikam story": {
    "title": "Prahaar - The Nikam Story",
    "year": null,
-   "last": "2026-12-29",
-   "retries": 0,
-   "requeue": true
+   "last": "2026-12-31",
+   "retries": 1
   },
   "titanic": {
    "title": "Titanic",
    "year": 1997,
-   "last": "2026-12-29",
-   "retries": 0,
-   "requeue": true
+   "last": "2026-12-31",
+   "retries": 1
   },
   "star wars episode vii the force awakens": {
    "title": "Star Wars: Episode VII - The Force Awakens",
    "year": 2015,
-   "last": "2026-12-29",
-   "retries": 0,
-   "requeue": true
-  },
-  "avengers infinity war": {
-   "title": "Avengers: Infinity War",
-   "year": 2018,
-   "last": "2026-12-29",
-   "retries": 0,
-   "requeue": true
-  },
-  "zootopia 2": {
-   "title": "Zootopia 2",
-   "year": 2025,
-   "last": "2026-12-29",
-   "retries": 0,
-   "requeue": true
-  },
-  "the odyssey 2026": {
-   "title": "The Odyssey (2026)",
-   "year": null,
-   "last": "2026-12-29",
-   "retries": 0,
-   "requeue": true
+   "last": "2026-12-31",
+   "retries": 1
   },
   "resident evil 2026": {
    "title": "Resident Evil (2026)",
@@ -346,6 +307,192 @@
    "title": "Wife & Dog",
    "year": 2027,
    "last": "2026-12-30",
+   "retries": 0
+  },
+  "babies": {
+   "title": "Babies",
+   "year": 2027,
+   "last": "2026-12-31",
+   "retries": 0
+  },
+  "cocomelon the movie": {
+   "title": "CoComelon: The Movie",
+   "year": 2027,
+   "last": "2026-12-31",
+   "retries": 0
+  },
+  "untitled neon horror film": {
+   "title": "Untitled Neon Horror Film",
+   "year": 2027,
+   "last": "2026-12-31",
+   "retries": 0
+  },
+  "live like that": {
+   "title": "Live Like That",
+   "year": 2027,
+   "last": "2026-12-31",
+   "retries": 0
+  },
+  "saint paisios": {
+   "title": "Saint Paisios",
+   "year": 2027,
+   "last": "2026-12-31",
+   "retries": 0
+  },
+  "untitled dc event film": {
+   "title": "Untitled DC Event Film",
+   "year": 2027,
+   "last": "2026-12-31",
+   "retries": 0
+  },
+  "wind of change": {
+   "title": "Wind of Change",
+   "year": 2027,
+   "last": "2026-12-31",
+   "retries": 0
+  },
+  "untitled warner bros event film": {
+   "title": "Untitled Warner Bros. Event Film",
+   "year": 2027,
+   "last": "2026-12-31",
+   "retries": 0
+  },
+  "fauzi": {
+   "title": "Fauzi",
+   "year": 2027,
+   "last": "2026-12-31",
+   "retries": 0
+  },
+  "wolf cre3k": {
+   "title": "Wolf Cre3k",
+   "year": 2027,
+   "last": "2026-12-31",
+   "retries": 0
+  },
+  "day drinker": {
+   "title": "Day Drinker",
+   "year": 2027,
+   "last": "2026-12-31",
+   "retries": 0
+  },
+  "the apothecary diaries the late ladys treasure": {
+   "title": "The Apothecary Diaries: The Late Lady’s Treasure",
+   "year": 2027,
+   "last": "2026-12-31",
+   "retries": 0
+  },
+  "the surgeon": {
+   "title": "The Surgeon",
+   "year": 2027,
+   "last": "2026-12-31",
+   "retries": 0
+  },
+  "untitled disney film": {
+   "title": "Untitled Disney Film",
+   "year": 2027,
+   "last": "2026-12-31",
+   "retries": 0
+  },
+  "varanasi": {
+   "title": "Varanasi",
+   "year": 2027,
+   "last": "2026-12-31",
+   "retries": 0
+  },
+  "boys for life": {
+   "title": "Boys for Life",
+   "year": 2027,
+   "last": "2026-12-31",
+   "retries": 0
+  },
+  "chiikawa the movie the secret of the mermaid island": {
+   "title": "Chiikawa the Movie: The Secret of the Mermaid Island",
+   "year": 2027,
+   "last": "2026-12-31",
+   "retries": 0
+  },
+  "untitled iconic events family title": {
+   "title": "Untitled Iconic Events Family Title",
+   "year": 2027,
+   "last": "2026-12-31",
+   "retries": 0
+  },
+  "adventures in odyssey the movie": {
+   "title": "Adventures in Odyssey: The Movie",
+   "year": 2027,
+   "last": "2026-12-31",
+   "retries": 0
+  },
+  "kung fu soccer": {
+   "title": "Kung Fu Soccer",
+   "year": 2026,
+   "last": "2026-12-31",
+   "retries": 0
+  },
+  "star wars the mandalorian and grogu": {
+   "title": "Star Wars: The Mandalorian and Grogu",
+   "year": 2026,
+   "last": "2026-12-31",
+   "retries": 0
+  },
+  "all wishes come true": {
+   "title": "All Wishes Come True!",
+   "year": 2026,
+   "last": "2026-12-31",
+   "retries": 0
+  },
+  "dear you": {
+   "title": "Dear You",
+   "year": 2026,
+   "last": "2026-12-31",
+   "retries": 0
+  },
+  "blades of the guardians": {
+   "title": "Blades of the Guardians",
+   "year": 2026,
+   "last": "2026-12-31",
+   "retries": 0
+  },
+  "scare out": {
+   "title": "Scare Out",
+   "year": 2026,
+   "last": "2026-12-31",
+   "retries": 0
+  },
+  "chiikawa the movie the secret of mermaid island": {
+   "title": "Chiikawa the Movie: The Secret of Mermaid Island",
+   "year": 2026,
+   "last": "2026-12-31",
+   "retries": 0
+  },
+  "avengers endgame 2026 re release": {
+   "title": "Avengers: Endgame 2026 Re-release",
+   "year": 2026,
+   "last": "2026-12-31",
+   "retries": 0
+  },
+  "boonie bears the hidden protector": {
+   "title": "Boonie Bears: The Hidden Protector",
+   "year": 2026,
+   "last": "2026-12-31",
+   "retries": 0
+  },
+  "godzilla minus zero": {
+   "title": "Godzilla Minus Zero",
+   "year": 2026,
+   "last": "2026-12-31",
+   "retries": 0
+  },
+  "the kings warden": {
+   "title": "The King’s Warden",
+   "year": 2026,
+   "last": "2026-12-31",
+   "retries": 0
+  },
+  "traces of justice": {
+   "title": "Traces of Justice",
+   "year": 2026,
+   "last": "2026-12-31",
    "retries": 0
   }
  }
