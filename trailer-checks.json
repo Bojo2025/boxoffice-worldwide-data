@@ -1,7 +1,7 @@
 {
- "day": "2026-12-31",
+ "day": "2027-01-01",
  "used": 75,
- "retries_used": 15,
+ "retries_used": 6,
  "misses": {
   "dr seuss the grinch": {
    "title": "Dr. Seuss' The Grinch",
@@ -111,47 +111,35 @@
    "last": "2026-12-31",
    "retries": 1
   },
-  "resident evil 2026": {
-   "title": "Resident Evil (2026)",
-   "year": null,
-   "last": "2026-12-29",
-   "retries": 0,
-   "requeue": true
-  },
   "yolki 13 ёлки 13": {
    "title": "Yolki 13 (Ёлки 13)",
    "year": null,
-   "last": "2026-12-29",
-   "retries": 0,
-   "requeue": true
+   "last": "2027-01-01",
+   "retries": 1
   },
   "nella gioia e nel dolore": {
    "title": "Nella gioia e nel dolore",
    "year": null,
-   "last": "2026-12-29",
-   "retries": 0,
-   "requeue": true
+   "last": "2027-01-01",
+   "retries": 1
   },
   "2 aile arasinda": {
    "title": "2 Aile Arasinda",
    "year": 2026,
-   "last": "2026-12-29",
-   "retries": 0,
-   "requeue": true
+   "last": "2027-01-01",
+   "retries": 1
   },
   "drag": {
    "title": "Drag",
    "year": 2027,
-   "last": "2026-12-29",
-   "retries": 0,
-   "requeue": true
+   "last": "2027-01-01",
+   "retries": 1
   },
   "maserati the brothers": {
    "title": "Maserati: The Brothers",
    "year": 2027,
-   "last": "2026-12-29",
-   "retries": 0,
-   "requeue": true
+   "last": "2027-01-01",
+   "retries": 1
   },
   "chiranjeevis megaverse season 1": {
    "title": "Chiranjeevi’s Megaverse: Season 1",
@@ -493,6 +481,228 @@
    "title": "Traces of Justice",
    "year": 2026,
    "last": "2026-12-31",
+   "retries": 0
+  },
+  "v": {
+   "title": "V",
+   "year": 2026,
+   "last": "2027-01-01",
+   "retries": 0
+  },
+  "detective conan fallen angel of the highway": {
+   "title": "Detective Conan: Fallen Angel of the Highway",
+   "year": 2026,
+   "last": "2027-01-01",
+   "retries": 0
+  },
+  "wildwood": {
+   "title": "Wildwood",
+   "year": 2026,
+   "last": "2027-01-01",
+   "retries": 0
+  },
+  "vanishing point": {
+   "title": "Vanishing Point",
+   "year": 2026,
+   "last": "2027-01-01",
+   "retries": 0
+  },
+  "vivant 25": {
+   "title": "Vivant 25",
+   "year": 2026,
+   "last": "2027-01-01",
+   "retries": 0
+  },
+  "mr mrs pardon": {
+   "title": "Mr. & Mrs. Pardon",
+   "year": 2026,
+   "last": "2027-01-01",
+   "retries": 0
+  },
+  "shelter": {
+   "title": "Shelter",
+   "year": 2026,
+   "last": "2027-01-01",
+   "retries": 0
+  },
+  "hope": {
+   "title": "Hope",
+   "year": 2026,
+   "last": "2027-01-01",
+   "retries": 0
+  },
+  "colony": {
+   "title": "Colony",
+   "year": 2026,
+   "last": "2027-01-01",
+   "retries": 0
+  },
+  "marsupilami": {
+   "title": "Marsupilami",
+   "year": 2026,
+   "last": "2027-01-01",
+   "retries": 0
+  },
+  "iron lung": {
+   "title": "Iron Lung",
+   "year": 2026,
+   "last": "2027-01-01",
+   "retries": 0
+  },
+  "return to silent hill": {
+   "title": "Return to Silent Hill",
+   "year": 2026,
+   "last": "2027-01-01",
+   "retries": 0
+  },
+  "cold war 1994": {
+   "title": "Cold War 1994",
+   "year": 2026,
+   "last": "2027-01-01",
+   "retries": 0
+  },
+  "wicker": {
+   "title": "Wicker",
+   "year": 2026,
+   "last": "2027-01-01",
+   "retries": 0
+  },
+  "kingdom 5": {
+   "title": "Kingdom 5",
+   "year": 2026,
+   "last": "2027-01-01",
+   "retries": 0
+  },
+  "crossing": {
+   "title": "Crossing",
+   "year": 2026,
+   "last": "2027-01-01",
+   "retries": 0
+  },
+  "la la land 2026 re release": {
+   "title": "La La Land 2026 Re-release",
+   "year": 2026,
+   "last": "2027-01-01",
+   "retries": 0
+  },
+  "primate": {
+   "title": "Primate",
+   "year": 2026,
+   "last": "2027-01-01",
+   "retries": 0
+  },
+  "the amazing digital circus the last act": {
+   "title": "The Amazing Digital Circus: The Last Act",
+   "year": 2026,
+   "last": "2027-01-01",
+   "retries": 0
+  },
+  "the magic faraway tree": {
+   "title": "The Magic Faraway Tree",
+   "year": 2026,
+   "last": "2027-01-01",
+   "retries": 0
+  },
+  "torrente for president": {
+   "title": "Torrente for President",
+   "year": 2026,
+   "last": "2027-01-01",
+   "retries": 0
+  },
+  "a werewolf boy": {
+   "title": "A Werewolf Boy",
+   "year": 2026,
+   "last": "2027-01-01",
+   "retries": 0
+  },
+  "all our tomorrows": {
+   "title": "All Our Tomorrows",
+   "year": 2026,
+   "last": "2027-01-01",
+   "retries": 0
+  },
+  "in the grey": {
+   "title": "In the Grey",
+   "year": 2026,
+   "last": "2027-01-01",
+   "retries": 0
+  },
+  "buddy": {
+   "title": "Buddy",
+   "year": 2026,
+   "last": "2027-01-01",
+   "retries": 0
+  },
+  "its ok": {
+   "title": "It's OK",
+   "year": 2026,
+   "last": "2027-01-01",
+   "retries": 0
+  },
+  "until we meet again": {
+   "title": "Until We Meet Again",
+   "year": 2026,
+   "last": "2027-01-01",
+   "retries": 0
+  },
+  "the tale of tsar saltan": {
+   "title": "The Tale of Tsar Saltan",
+   "year": 2026,
+   "last": "2027-01-01",
+   "retries": 0
+  },
+  "doraemon nobita and the new castle of the undersea devil": {
+   "title": "Doraemon: Nobita and the New Castle of the Undersea Devil",
+   "year": 2026,
+   "last": "2027-01-01",
+   "retries": 0
+  },
+  "billie eilish hit me hard and soft": {
+   "title": "Billie Eilish: Hit Me Hard and Soft",
+   "year": 2026,
+   "last": "2027-01-01",
+   "retries": 0
+  },
+  "solo mio": {
+   "title": "Solo Mio",
+   "year": 2026,
+   "last": "2027-01-01",
+   "retries": 0
+  },
+  "shaun the sheep the beast of mossy bottom": {
+   "title": "Shaun the Sheep: The Beast of Mossy Bottom",
+   "year": 2026,
+   "last": "2027-01-01",
+   "retries": 0
+  },
+  "the perfect holiday": {
+   "title": "The Perfect Holiday",
+   "year": 2026,
+   "last": "2027-01-01",
+   "retries": 0
+  },
+  "a part of me": {
+   "title": "A Part of Me",
+   "year": 2026,
+   "last": "2027-01-01",
+   "retries": 0
+  },
+  "hadestown the musical": {
+   "title": "Hadestown: The Musical",
+   "year": 2026,
+   "last": "2027-01-01",
+   "retries": 0
+  },
+  "stray kids the dominate experience": {
+   "title": "Stray Kids: The Dominate Experience",
+   "year": 2026,
+   "last": "2027-01-01",
+   "retries": 0
+  },
+  "cars 2026 re release": {
+   "title": "Cars 2026 Re-release",
+   "year": 2026,
+   "last": "2027-01-01",
    "retries": 0
   }
  }
